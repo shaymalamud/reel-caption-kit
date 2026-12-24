@@ -1,0 +1,3 @@
+Stop timing captions by hand.
+Paste your script, get timed subtitles in seconds.
+It works in English and Hebrew, and it is free and open source.

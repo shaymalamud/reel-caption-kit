@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reel-caption-kit"
+version = "0.1.0"
+description = "Turn a short script into timed SRT/VTT/ASS captions for reels and shorts. Hebrew + English."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["captions", "subtitles", "srt", "reels", "video", "hebrew"]
+
+[project.scripts]
+reel-caption-kit = "reel_caption_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
